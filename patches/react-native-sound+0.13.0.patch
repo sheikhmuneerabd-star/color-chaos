@@ -1,0 +1,8 @@
+diff --git a/node_modules/react-native-sound/android/src/main/AndroidManifestNew.xml b/node_modules/react-native-sound/android/src/main/AndroidManifestNew.xml
+index a2f47b6..94cbbcf 100644
+--- a/node_modules/react-native-sound/android/src/main/AndroidManifestNew.xml
++++ b/node_modules/react-native-sound/android/src/main/AndroidManifestNew.xml
+@@ -1,2 +1 @@
+-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+-</manifest>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android" />
